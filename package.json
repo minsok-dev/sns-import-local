@@ -1,0 +1,20 @@
+{
+  "name": "sns-import-local",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Playwright crawl for Band/Instagram + upload to server raw Import API",
+  "scripts": {
+    "login": "node ./bin/sns-import.js login",
+    "login:12": "node ./bin/sns-import.js login --source=12",
+    "login:profile3": "node ./bin/sns-import.js login --profile=3",
+    "warmup": "node ./bin/sns-import.js warmup",
+    "crawl": "node ./bin/sns-import.js crawl",
+    "crawl:12": "node ./bin/sns-import.js crawl --source=12",
+    "run": "node ./bin/sns-import.js run",
+    "run:12": "node ./bin/sns-import.js run --source=12 --force --limit=1 --headed",
+    "upload": "node ./bin/sns-import.js upload"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
