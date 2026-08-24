@@ -11,3 +11,17 @@
 
 서버 크롤 창과 겹쳐도 동작상 문제는 없으나, 동일 소스 동시 크롤은 세션 잠금·중복 스킵이 늘어날 수 있다.  
 가능하면 서버 배치와 **1시간 이상** 어긋나게 잡는다.
+
+## 관리자 카톡 알림 (opt-in)
+
+`npm run run` 종료 후 `kakao-pc-collect notify-test` 로 요약을 보냅니다.
+
+```text
+# sns-import-local/.env
+SNS_ADMIN_NOTIFY=1
+KAKAO_PC_COLLECT_ROOT=D:/site_kdance/kakao-pc-collect
+# 또는 kakao-pc-collect/.env 의 KAKAO_ADMIN_NOTIFY_SEARCH 사용
+KAKAO_ADMIN_NOTIFY_SEARCH=댄스인포관리자
+```
+
+`--dry-run` / `login` 에서는 전송하지 않습니다.

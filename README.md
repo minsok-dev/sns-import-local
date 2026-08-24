@@ -12,6 +12,8 @@
 | DB | 직접 접속 없음 | Admin API → `tbl_ingest_raw` |
 | 하류 | — | `ingest_parse` → exact → OCR |
 
+완료 후 관리자 카톡(opt-in): `SNS_ADMIN_NOTIFY=1` + `KAKAO_PC_COLLECT_ROOT` → `kakao-pc-collect notify-test`
+
 계약: [docs/phase0-contracts.md](./docs/phase0-contracts.md)
 
 ## 요구 사항
