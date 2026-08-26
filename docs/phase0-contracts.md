@@ -49,7 +49,7 @@
 | field | 역할 |
 |-------|------|
 | `payload` | 위 JSON (Content-Type 붙이지 않음 — formidable 오인 방지) |
-| `file_0` … `file_N` | 이미지 원본 (순서 = 캐러셀 순서). 밴드 최대 5, IG 최대 10 |
+| `file_0` … `file_N` | 이미지 원본 (순서 = 캐러셀 순서). 밴드·IG 최대 10 (카카오 묶음과 통일) |
 
 - 선최적화(Pillow/sharp) **없음** — 서버 `optimizeIngestImageBuffer` 적용
 - 파일당 ingress **50MiB** (카카오와 동일)
