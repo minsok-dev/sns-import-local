@@ -71,6 +71,8 @@
 |------|------|
 | `raw_inserted` | 신규 raw + 이미지 저장 |
 | `skipped_dup` | 이미 동일 external_post_id |
+| `already_rejected` | 거부 목록에 의해 OCR 미생성(raw는 저장·거부 스킵). 단건 전부 거부 또는 묶음 전원 거부 |
+| `raw_image_failed` | 이미지 수집 실패로 raw error 기록 |
 | `raw_image_failed` | 이미지 실패로 error raw 기록 |
 | `cursor_updated` | cursor API 전용 |
 
