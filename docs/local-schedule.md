@@ -14,7 +14,15 @@
 
 ## 관리자 카톡 알림 (opt-in)
 
-`npm run run` 종료 후 `kakao-pc-collect notify-test` 로 요약을 보냅니다.
+`npm run run` / `npm run warmup` 종료 후 `kakao-pc-collect notify-test` 로 요약을 보냅니다.  
+**성공뿐 아니라 실패도 전송**합니다.
+
+| 상황 | 알림 제목 |
+|------|-----------|
+| 정상 수집 | `[SNS수집] 성공` |
+| 밴드/인스타 로그인·세션 만료 | `[SNS수집] 실패 (세션)` |
+| `manifest HTTP 403` · 관리자 쿠키 만료 | `[SNS수집] 실패 (서버인증)` |
+| 워밍업 세션 실패 | `[SNS워밍업] 실패 (세션)` |
 
 ```text
 # sns-import-local/.env

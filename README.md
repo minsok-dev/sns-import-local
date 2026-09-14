@@ -13,7 +13,8 @@
 | 하류 | — | `ingest_parse` → exact → OCR |
 | 거부 목록 | DB 없음(서버 SSOT) | Import/`parse`가 `tbl_ingest_reject_sha` 검사. 응답 `next=already_rejected`면 OCR 미생성(raw는 유지). 부분 거부여도 묶음은 전체 업로드 |
 
-완료 후 관리자 카톡(opt-in): `SNS_ADMIN_NOTIFY=1` + `KAKAO_PC_COLLECT_ROOT` → `kakao-pc-collect notify-test`
+완료·실패 후 관리자 카톡(opt-in): `SNS_ADMIN_NOTIFY=1` + `KAKAO_PC_COLLECT_ROOT` → `kakao-pc-collect notify-test`  
+(서버 쿠키 403, 밴드/인스타 세션 오류, 워밍업 실패 포함. `--dry-run`/`login` 제외)
 
 계약: [docs/phase0-contracts.md](./docs/phase0-contracts.md)
 
