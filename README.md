@@ -16,7 +16,8 @@
 완료·실패 후 관리자 카톡(opt-in): `SNS_ADMIN_NOTIFY=1` + `KAKAO_PC_COLLECT_ROOT` → `kakao-pc-collect notify-test`  
 (서버 쿠키 403, 밴드/인스타 세션 오류, 워밍업 실패 포함. `--dry-run`/`login` 제외)
 
-계약: [docs/phase0-contracts.md](./docs/phase0-contracts.md)
+계약: [docs/phase0-contracts.md](./docs/phase0-contracts.md)  
+카카오 수집과의 규칙 차이: [kakao-import-local/docs/kakao-vs-band-collect-rules.md](../kakao-import-local/docs/kakao-vs-band-collect-rules.md)
 
 ## 요구 사항
 

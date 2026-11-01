@@ -75,6 +75,7 @@
 | `raw_image_failed` | 이미지 수집 실패로 raw error 기록 |
 | `raw_image_failed` | 이미지 실패로 error raw 기록 |
 | `cursor_updated` | cursor API 전용 |
+| `band_gated` | 밴드 비포스터·유사 포스터. raw만 저장, OCR 없음 |
 
 parse/OCR는 **트리거하지 않음**.
 
